@@ -1,1 +1,3 @@
 Halo, sedang menggunakan git untuk menyimpan repository proyek 
+
+di line ini saya menambahkan update 

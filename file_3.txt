@@ -1,0 +1,3 @@
+Halo, saya anggota 3.
+Ini adalah file ketiga saya.
+Saya menggunakan MacBook untuk mengerjakan tugas Git.
